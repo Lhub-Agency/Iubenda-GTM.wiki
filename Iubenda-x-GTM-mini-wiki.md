@@ -20,37 +20,37 @@ Use whatever Tag you need. Just remember to divide between categories:
 **Custom event**<br>
 `iubenda_consent_given`<br><br>
 **Additionals options:**
-* _All custom events_
+_All custom events_
 
 #### Consent not requested (outside EU/CCPA)
 **Custom event**<br>
 `iubenda_preference_not_needed`<br><br>
 **Additionals options:**
-* _All custom events_
+_All custom events_
 
 #### Consent for Basic interactions & functionalities
 **Custom event**<br>
 `iubenda_consent_given_purpose_2`<br><br>
 **Additionals options:**
-* _All custom events_
+_All custom events_
 
 #### Consent for Experience enhancement
 **Custom event**<br>
 `iubenda_consent_given_purpose_3`<br><br>
 **Additionals options:**
-* _All custom events_
+_All custom events_
 
 #### Consent Analytics
 **Custom event**<br>
 `iubenda_consent_given_purpose_4`<br><br>
 **Additionals options:**
-* _All custom events_
+_All custom events_
 
 #### Consent for Targeting & advertising
 **Custom event**<br>
 * `iubenda_consent_given_purpose_5`<br><br>
 **Additionals options:**
-* _All custom events_
+_All custom events_
 
 ### Exception activators
 
@@ -59,13 +59,13 @@ Use whatever Tag you need. Just remember to divide between categories:
 `.*` for Use regular expression match<br><br>
 **Additionals options:**
 _Some custom events_<br>
-* `iubenda_ccpa_opted_out` equals to `true`
+`iubenda_ccpa_opted_out` equals to `true`
 
 #### Not accepted
 **Page view**<br><br>
 **Additionals options:**
 _Some custom events_<br>
-* `Iubenda Cookie` does not contain `“consent”:true`
+`Iubenda Cookie` does not contain `“consent”:true`
 
 ## Variables
 
