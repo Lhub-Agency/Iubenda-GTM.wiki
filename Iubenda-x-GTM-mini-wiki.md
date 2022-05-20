@@ -22,6 +22,7 @@ Use whatever Tag you need. Just remember to divide between categories:
 **Additionals options:**<br>
 _All custom events_
 
+<br>
 
 #### Consent not requested (outside EU/CCPA)
 **Custom event:**<br>
