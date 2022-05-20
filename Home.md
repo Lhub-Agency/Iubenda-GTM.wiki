@@ -105,7 +105,10 @@ _Some custom events_<br>
 
 #### iubenda_ccpa_opted_out
 **Proprietary cookie:**<br>
-Cookie name: `_iub_cs-95533389`<br><br>
+Cookie name: `_iub_cs-XXXXXXXX`<br>
+_XXXXXXXX_ must be replaced with the ID of the Iubenda cookiePolicyId that you can find in the Iubenda Banner Code.<br><br>
+![iubendaCookieId](https://i.imgur.com/x3I4lbQ.png)
+<br><br>
 **Additionals options:**<br>
 Check `Decodes the cookie in URI format`
 
