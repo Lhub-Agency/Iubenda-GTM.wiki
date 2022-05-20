@@ -21,7 +21,7 @@ Use whatever Tag you need. Just remember to divide between categories:
 `iubenda_consent_given`<br><br>
 **Additionals options:**
 * _All custom events_
-<br>
+
 #### Consent not requested (outside EU/CCPA)
 **Custom event**<br>
 `iubenda_preference_not_needed`<br><br>
