@@ -81,6 +81,8 @@ _Some custom events_<br>
 _Some custom events_<br>
 `Iubenda Cookie` does not contain `“consent”:true`
 
+<br>
+
 ## Variables
 
 ### Defined by the user
