@@ -30,11 +30,15 @@ _All custom events_
 **Additionals options:**<br>
 _All custom events_
 
+<br>
+
 #### Consent for Basic interactions & functionalities
 **Custom event:**<br>
 `iubenda_consent_given_purpose_2`<br><br>
 **Additionals options:**<br>
 _All custom events_
+
+<br>
 
 #### Consent for Experience enhancement
 **Custom event:**<br>
@@ -42,11 +46,15 @@ _All custom events_
 **Additionals options:**<br>
 _All custom events_
 
+<br>
+
 #### Consent Analytics
 **Custom event:**<br>
 `iubenda_consent_given_purpose_4`<br><br>
 **Additionals options:**<br>
 _All custom events_
+
+<br>
 
 #### Consent for Targeting & advertising
 **Custom event:**<br>
@@ -63,6 +71,8 @@ _All custom events_
 _Some custom events_<br>
 `iubenda_ccpa_opted_out` equals to `true`
 
+<br>
+
 #### Not accepted
 **Page view**<br><br>
 **Additionals options:**
@@ -78,6 +88,8 @@ _Some custom events_<br>
 Cookie name: `_iub_cs-95533389`<br><br>
 **Additionals options:**<br>
 Check `Decodes the cookie in URI format`
+
+<br>
 
 #### iubenda_ccpa_opted_out
 **Data layer variable:**<br><br>
