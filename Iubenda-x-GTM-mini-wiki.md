@@ -58,9 +58,11 @@ _All custom events_
 
 #### Consent for Targeting & advertising
 **Custom event:**<br>
-* `iubenda_consent_given_purpose_5`<br><br>
+`iubenda_consent_given_purpose_5`<br><br>
 **Additionals options:**<br>
 _All custom events_
+
+<br>
 
 ### Exception activators
 
@@ -75,7 +77,7 @@ _Some custom events_<br>
 
 #### Not accepted
 **Page view**<br><br>
-**Additionals options:**
+**Additionals options:**<br>
 _Some custom events_<br>
 `Iubenda Cookie` does not contain `“consent”:true`
 
@@ -84,7 +86,7 @@ _Some custom events_<br>
 ### Defined by the user
 
 #### iubenda_ccpa_opted_out
-**Proprietary cookie:**<br><br>
+**Proprietary cookie:**<br>
 Cookie name: `_iub_cs-95533389`<br><br>
 **Additionals options:**<br>
 Check `Decodes the cookie in URI format`
@@ -92,6 +94,6 @@ Check `Decodes the cookie in URI format`
 <br>
 
 #### iubenda_ccpa_opted_out
-**Data layer variable:**<br><br>
-Data layer variable name: `iubenda_ccpa_opted_out`<br><br>
+**Data layer variable:**<br>
+Data layer variable name: `iubenda_ccpa_opted_out`<br>
 Data tier version: `Version 2`
