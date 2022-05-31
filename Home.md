@@ -1,4 +1,4 @@
-# Welcome to the Unbounce Accordition wiki!
+# Welcome to the GTM x Iubenda!
 
 Here you will find more information regarding the tags, activators and variables available in GTM.
 
